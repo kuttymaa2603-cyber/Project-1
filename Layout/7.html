@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Schedule Your Service</title>
+
+<style>
+/* ---------- Colors & Base ---------- */
+:root {
+    --primary: #4a275f;
+    --lavender: #b9bafc;
+    --lavender-dark: #8d8eee;
+    --panel-bg: #ffffff;
+    --muted: #777;
+}
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2e8f2;
+}
+
+/* ---------- Header ---------- */
+header {
+    background: var(--primary);
+    padding: 14px 30px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+nav a {
+    margin-right: 22px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.search-box {
+    margin-left: auto;
+    background: #eee;
+    border-radius: 20px;
+    padding: 8px 14px;
+}
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+}
+
+/* ---------- Page Container ---------- */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: var(--panel-bg);
+    padding: 32px;
+    border-radius: 6px;
+}
+
+/* ---------- Headings ---------- */
+h1 {
+    text-align: center;
+    font-size: 26px;
+}
+.subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+/* ---------- Schedule Grid ---------- */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 28px;
+}
+
+/* Column Headings */
+.col-title {
+    font-weight: 600;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+/* ---------- Date Picker (Left) ---------- */
+.date-box {
+    border: 1px solid #ccc;
+    padding: 14px;
+    border-radius: 6px;
+}
+.date-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.calendar-box {
+    margin-top: 14px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* ---------- Availability (Middle) ---------- */
+.time-slot-box {
+    margin-top: 12px;
+}
+.time-row {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+.time-btn {
+    flex: 1;
+    padding: 10px 0;
+    text-align: center;
+    border: 1px solid #555;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.time-btn:hover {
+    background: #eee;
+}
+
+/* ---------- Service Details (Right) ---------- */
+.service-details p {
+    margin: 6px 0;
+}
+.req-btn {
+    margin-top: 20px;
+    width: 100%;
+    background: var(--lavender);
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.req-btn:hover {
+    background: var(--lavender-dark);
+    color: #fff;
+}
+
+footer {
+    margin-top: 40px;
+    background: #4a275f;
+    color: #fff;
+    padding: 30px;
+}
+footer .f-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+footer a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+    margin: 4px 0;
+}
+
+@media(max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    footer .f-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!---------------- HEADER ---------------->
+<header>
+    <img src="bueaty_lg2-removebg-preview.png" alt="Logo">
+
+    <nav style="margin-left: 40px;">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contactus.html">Contact</a>
+    </nav>
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+    </div>
+</header>
+
+<!---------------- MAIN CONTENT ---------------->
+<div class="container">
+
+    <a href="#" style="text-decoration:none; color:#000;">← Back</a>
+
+    <h1>Schedule Your Service</h1>
+    <p class="subtitle">Check Out Our Availability And Book The Date And Time That Works For You</p>
+
+    <div class="grid">
+
+        <!-- LEFT: DATE PICKER -->
+        <div>
+            <div class="col-title">Select A Date And Time</div>
+
+            <div class="date-box">
+                <label>Date</label>
+                <input type="text" value="05/12/2025">
+            </div>
+
+            <div class="calendar-box">
+                <img src="calendar-screenshot.png" width="100%" alt="">
+                <!-- Insert your actual calendar UI image or calendar code -->
+            </div>
+        </div>
+
+        <!-- MIDDLE: TIME SLOTS -->
+        <div>
+            <div class="col-title">India Standard Time (IST)</div>
+
+            <h3 style="margin:0 0 10px;">Availability For Monday 12 May</h3>
+
+            <div class="time-slot-box">
+
+                <div class="time-row">
+                    <div class="time-btn">2:30 am</div>
+                    <div class="time-btn">2:00 am</div>
+                </div>
+
+                <div class="time-row">
+                    <div class="time-btn">3:30 am</div>
+                    <div class="time-btn">3:00 am</div>
+                </div>
+
+                <div class="time-row">
+                    <div class="time-btn">4:30 am</div>
+                    <div class="time-btn">4:00 am</div>
+                </div>
+
+                <div class="time-row">
+                    <div class="time-btn">5:30 am</div>
+                    <div class="time-btn">5:00 am</div>
+                </div>
+
+                <div class="time-row">
+                    <div class="time-btn">6:30 am</div>
+                    <div class="time-btn">6:00 am</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT: SERVICE DETAILS -->
+        <div>
+            <div class="col-title">Service Details</div>
+
+            <div class="service-details">
+                <p><strong>Bridal Makeup Luxury Package</strong></p>
+                <p>Rs 25000 Negotiable</p>
+
+                <p><strong>12 May 2025 At 2:30 AM</strong></p>
+
+                <p>Client’s Place</p>
+                <p>Admin</p>
+                <p>8 Hr</p>
+
+                <button class="req-btn">Request To Book</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!---------------- FOOTER ---------------->
+<footer>
+    <div class="f-grid">
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div>
+            <h3>Services</h3>
+            <a href="#">Mission</a>
+            <a href="#">Integrations</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Industries</a>
+        </div>
+
+        <div>
+            <h3>Other Links</h3>
+            <a href="#">Blog</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cancellation & Refund</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div>
+            <h3>Contact Info</h3>
+            <p>📍 Banjara Hills, Hyderabad</p>
+            <p>📞 +91-869-011-0011</p>
+            <p>✉ bookingmyna@gmail.com</p>
+        </div>
+    </div>
+
+    <p style="text-align:center; margin-top:20px; opacity:.7;">
+        © 2008–2025 Makeover booking service. All Rights Reserved
+    </p>
+</footer>
+
+</body>
+</html>
